@@ -9,7 +9,7 @@ A [Yazi](https://github.com/sxyazi/yazi) plugin based about vim motions.
 > Install from this fork:
 >
 > ```sh
-> ya pkg add <your-github-user>/relative-motions
+> ya pkg add larpdefend/relative-motions
 > ```
 
 <https://github.com/dedukun/relative-motions.yazi/assets/25795432/04fb186a-5efe-442d-8d7b-2dccb6eee408>
