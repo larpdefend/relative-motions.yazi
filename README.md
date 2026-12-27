@@ -2,11 +2,21 @@
 
 A [Yazi](https://github.com/sxyazi/yazi) plugin based about vim motions.
 
+> **Fork note:** compatibility fixes for Yazi v26.x:
+> - replaced removed `ya.mgr_emit()` with `ya.emit()`;
+> - updated `Current:redraw` for Yazi v26.x (keeps truncation and drag-and-drop while showing line numbers).
+>
+> Install from this fork:
+>
+> ```sh
+> ya pkg add <your-github-user>/relative-motions
+> ```
+
 <https://github.com/dedukun/relative-motions.yazi/assets/25795432/04fb186a-5efe-442d-8d7b-2dccb6eee408>
 
 ## Requirements
 
-- [Yazi](https://github.com/sxyazi/yazi) v25.5.28+
+- [Yazi](https://github.com/sxyazi/yazi) v26.9.1+ (tested on v26.9.1)
 
 ## Installation
 
